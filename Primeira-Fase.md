@@ -11,4 +11,4 @@ Foram criados um **renderer**, uma **cena** com fundo preto e uma **câmera**, a
 O objeto foi, então, carregado, tendo sua **posição** e sua **escala** definidas antes de ser adicionado à cena. Depois de definir a **rotação**, para facilitar a visualização do objeto 3D, foi feita a chamada de função `requestAnimatioFrame()`, mencionada anteriormente. 
 
 ### Resultado
-![Fase1.png](file:///Users/Sofia/Desktop/Screen%20Shot%202018-05-08%20at%202.50.19%20PM.png)
+![Fase1](file:///Users/Sofia/Desktop/Screen%20Shot%202018-05-08%20at%202.50.19%20PM.png)
